@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h2>Add New Contact</h2>
+  <input type="text" id="contact-firstname" placeholder="FirstName">
+  <input type="text" id="contact-lastname" placeholder="LastName">
+  <input type="text" id="contact-phone" placeholder="Phone">
+  <input type="email" id="contact-email" placeholder="Email">
+  <input type="text" id="contact-cid" placeholder="ID">
+  <input type="text" id="contact-branch" placeholder="Branch">
+  <input type="text" id="contact-address" placeholder="Address">
+  <input type="text" id="contact-street" placeholder="Street">
+  <select id="contact-category">
+    <option value="Family">Family</option>
+    <option value="Friends">Friends</option>
+    <option value="Student">Student</option>
+    <option value="Work">Work</option>
+  </select>
+  <button onclick="addContact()">Add Contact</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
